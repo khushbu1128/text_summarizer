@@ -1,0 +1,31 @@
+{
+  "app": {
+    "title": "Text Summarizer",
+    "description": "Upload text or a document and generate Extractive or Abstractive summaries.",
+    "theme": "light",
+    "language": "english"
+  },
+  "preprocessing": {
+    "remove_stopwords": true,
+    "lowercase": true
+  },
+  "extractive": {
+    "summary_ratio": 0.3,
+    "max_sentences": 5
+  },
+  "abstractive": {
+    "model_name": "t5-small",
+    "max_length": 100,
+    "min_length": 30,
+    "use_gpu": true
+  },
+  "evaluation": {
+    "metrics": ["rouge1", "rouge2", "rougeL"]
+  },
+  "paths": {
+    "data_dir": "data",
+    "models_dir": "models",
+    "uploads_dir": "uploads",
+    "notebooks_dir": "notebooks"
+  }
+}

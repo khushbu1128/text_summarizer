@@ -1,0 +1,20 @@
+# Web app framework
+streamlit==1.37.0
+
+# NLP & Text Processing
+nltk==3.8.1
+sumy==0.11.0
+regex==2023.12.25
+
+# Machine Learning & Vectorization
+scikit-learn==1.4.2
+
+# Deep Learning & Transformers
+torch==2.2.2
+transformers==4.41.2
+sentencepiece==0.2.0
+sacremoses==0.1.1
+
+# Optional: to avoid warnings/errors
+tqdm==4.66.4
+numpy==1.26.4
